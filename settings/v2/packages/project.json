@@ -1,0 +1,57 @@
+{
+  "__version__": "1.0.6",
+  "layer": [
+    {
+      "name": "Default",
+      "value": 1
+    },
+    {
+      "name": "card",
+      "value": 2
+    },
+    {
+      "name": "laoshu",
+      "value": 4
+    },
+    {
+      "name": "tianhuaban",
+      "value": 8
+    },
+    {
+      "name": "youjian",
+      "value": 16
+    },
+    {
+      "name": "yangdi",
+      "value": 32
+    },
+    {
+      "name": "dimian",
+      "value": 64
+    },
+    {
+      "name": "daoju",
+      "value": 128
+    },
+    {
+      "name": "npc",
+      "value": 256
+    },
+    {
+      "name": "9youjian",
+      "value": 512
+    },
+    {
+      "name": "zhuzi",
+      "value": 1024
+    },
+    {
+      "name": "chuangsongdai",
+      "value": 2048
+    },
+    {
+      "name": "Boss",
+      "value": 4096
+    }
+  ]
+}
